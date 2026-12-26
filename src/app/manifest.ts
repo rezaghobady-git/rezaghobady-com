@@ -16,12 +16,17 @@ export default function manifest(): MetadataRoute.Manifest {
                 type: 'image/x-icon',
             },
             {
-                src: '/icon-192.png',
+                src: '/icon-192.png?v=2',
                 sizes: '192x192',
                 type: 'image/png',
             },
             {
-                src: '/icon-512.png',
+                src: '/icon-512.png?v=2',
+                sizes: '512x512',
+                type: 'image/png',
+            },
+            {
+                src: '/maskable-512.png',
                 sizes: '512x512',
                 type: 'image/png',
                 purpose: 'maskable', // This lets Android clip the icon to its preferred shape
