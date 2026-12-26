@@ -27,7 +27,8 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
-      // ... your existing redirects here ...
+      // Old address of the QR card page
+      { source: '/QRCode', destination: '/qr', permanent: false },
     ];
   },
 };
