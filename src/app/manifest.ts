@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
         name: 'Reza Ghobady',
         short_name: 'Reza',
         description: 'AI, Automation, and Art',
-        start_url: '/QRCode', // Opens directly to your card
+        start_url: '/qr', // Opens directly to your card
         display: 'standalone',
         background_color: '#1a1a1a',
         theme_color: '#1a1a1a',
